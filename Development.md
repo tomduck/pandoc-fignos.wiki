@@ -104,4 +104,4 @@ The following questions need to be answered; discuss in [Issue #34](https://gith
 
 ### To do ###
 
-The answers to the above questions can presumably be obtained by creating a Word document and unpacking the document.xml file.  The Word document should be as close as possible to the markdown document I give above.  Please note the Word version.
+The answers to the above questions can presumably be obtained by creating a Word document and unpacking the document.xml file.  The Word document should be *as close as possible* to the markdown document I give above.  Please note the Word version.
