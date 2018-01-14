@@ -1,7 +1,4 @@
 
-Development
-===========
-
 This page should be used for documentation in support of Issue discussions.
 
 
