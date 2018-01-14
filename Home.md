@@ -1,6 +1,3 @@
-Welcome to the pandoc-fignos wiki!
+**Contents:**
 
-Index
------
-
-1. Development
+ 1. [Development](https://github.com/tomduck/pandoc-fignos/wiki/Development) -- a page for developer notes in support of Issue discussions.
