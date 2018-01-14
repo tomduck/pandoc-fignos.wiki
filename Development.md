@@ -17,7 +17,7 @@ Consider a very simple document, represented in markdown as follows:
     
     Ref to +@fig:1.
 
-I processed this document with pandoc 2.1 and the pandoc-fignos filter, producing a docx file.  The OOXML can be viewed by unziping the docx file (into a new directory, otherwise it will spam your current one) and look at `word/document.xml`.  Here is the result, formatted for easy viewing:
+I processed this document with pandoc 2.1 and the pandoc-fignos filter, producing a docx file.  The OOXML can be viewed by unziping the docx file (into a new directory, otherwise it will spam your current one) and opening `word/document.xml`.  Here is the result, formatted for easy viewing:
 
 ~~~
 <?xml version="1.0" encoding="UTF-8"?>
