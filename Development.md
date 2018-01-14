@@ -84,7 +84,7 @@ There are four paragraph elements, encapsulated in `<w:p>...</w:p>` tags.  They 
  1. The bookmark start;
  2. The figure;
  3. The figure caption; and
- 4. The "Ref to Fig. 1." text and link.
+ 4. The "Ref to fig. 1." text and link.
 
 Between paragraphs 3 and 4 is a bookmark end tag.
 
