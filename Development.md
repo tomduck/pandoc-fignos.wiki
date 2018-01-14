@@ -88,6 +88,7 @@ There are four paragraph elements, encapsulated in `<w:p>...</w:p>` tags.  They 
 
 Between paragraphs 3 and 4 is a bookmark end tag.
 
+
 ### Questions ###
 
 The following questions need to be answered; discuss in [Issue #34](https://github.com/tomduck/pandoc-fignos/issues/34), please.
